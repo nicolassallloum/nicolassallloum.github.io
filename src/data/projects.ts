@@ -1,0 +1,6 @@
+export const projects = [
+  { title: 'Nix Life OS', slug: 'nix-life-os', description: 'Personal AI-powered life operating system for health, finance, productivity, goals, tasks, and project management.', tech: ['Laravel','Vue.js','PostgreSQL','Docker'], status: 'Future Product', icon: 'Activity' },
+  { title: 'Government Blockchain Services Platform', slug: 'government-blockchain-services-platform', description: 'Blockchain platform for government services, KYC, resident wallets, transactions, AML, alerts, audit logs, and blockchain proofs.', tech: ['Angular','Node.js','PostgreSQL','Hyperledger Fabric','CouchDB'], status: 'Featured Case Study', icon: 'ShieldCheck' },
+  { title: 'Nix DataBridge', slug: 'nix-databridge', description: 'Data migration and metadata platform with ETL pipelines, staging tables, final tables, job execution, and data quality rules.', tech: ['PostgreSQL','Kafka','NiFi','Spark','FastAPI','Vue'], status: 'Data Platform', icon: 'Database' },
+  { title: 'Blockchain API Integration', slug: 'blockchain-api-integration', description: 'REST APIs for blockchain transactions, KYC, wallets, audit logs, and dashboard data integrations.', tech: ['Node.js','Express.js','PostgreSQL','Fabric'], status: 'API Layer', icon: 'Blocks' }
+]

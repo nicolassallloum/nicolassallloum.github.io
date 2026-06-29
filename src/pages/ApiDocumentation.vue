@@ -1,0 +1,9 @@
+<script setup lang="ts">import SectionHeader from '@/components/SectionHeader.vue'; const cats=['Authentication','Health','Finance','Blockchain','Transactions','AML','Reports','Admin']; const endpoints=[['POST','/api/v1/auth/login'],['GET','/api/v1/health/dashboard'],['POST','/api/v1/government-blockchain/transactions'],['GET','/api/v1/aml-dashboard/summary'],['GET','/api/v1/reports/dashboard'],['GET','/api/v1/audit-logs']]</script>
+<template><SectionHeader eyebrow="API" title="API Documentation" subtitle="Clean endpoint documentation with method badges, auth cards, request examples, responses, and status codes."/><div class="grid gap-6 lg:grid-cols-[260px_1fr]"><aside class="nixo-card p-5"><h2 class="font-bold text-white">Categories</h2><div class="mt-4 space-y-2"><a v-for="c in cats" :key="c" class="block rounded-xl bg-white/5 px-4 py-3 text-slate-300">{{ c }}</a></div></aside><div class="space-y-5"><div class="nixo-card p-6"><h2 class="text-xl font-bold text-white">Authentication Token</h2><p class="mt-2 text-slate-400">Use Bearer token authentication for protected API routes.</p></div><div v-for="e in endpoints" :key="e[1]" class="nixo-card p-6"><span class="rounded-lg px-3 py-1 text-xs font-black" :class="e[0]==='GET'?'bg-green-300/15 text-green-200':'bg-blue-300/15 text-blue-200'">{{ e[0] }}</span><h2 class="mt-3 font-mono text-lg text-white">{{ e[1] }}</h2><pre class="code-block mt-4"><code>{
+  "Authorization": "Bearer YOUR_TOKEN",
+  "Accept": "application/json"
+}</code></pre><pre class="code-block mt-4"><code>{
+  "success": true,
+  "message": "Request completed",
+  "data": {}
+}</code></pre><div class="mt-4 flex gap-2"><span v-for="s in ['200','201','400','401','500']" :key="s" class="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-200">{{ s }}</span></div></div></div></div></template>
